@@ -1,0 +1,6 @@
+{
+  "name": "Noir Kaleidoscope",
+  "description": "An atmospheric interactive noir detective mobile game with the innovative 'Kaleidoscope of Truth' deduction system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
